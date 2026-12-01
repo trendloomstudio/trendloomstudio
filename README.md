@@ -1,99 +1,124 @@
-<div align="center">
+::: {align="center"}
+`<img src="assets/ajit-waghare-banner.png" alt="Ajit Waghare | Software Development, Digital Products and E-commerce" width="100%" />`{=html}
 
-# Hi, I'm Ajit Waghare 👋
+### Building practical software, digital products & business tools
 
-### Software Development · E-commerce Solutions · Digital Products · Creative Services
+[![GitHub](https://img.shields.io/badge/GitHub-trendloomstudio-181717?style=flat-square&logo=github)](https://github.com/trendloomstudio)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ajitwaghare)
+[![Website](https://img.shields.io/badge/Website-TrendLoom-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://trendloom.in)
+[![Email](https://img.shields.io/badge/Email-ajit%40trendloom.in-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ajit@trendloom.in)
+:::
 
-I build practical digital solutions for businesses, creators, and online stores.
+------------------------------------------------------------------------
 
-[![GitHub](https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/trendloomstudio)
-<!-- Uncomment and fill in once you have the URLs:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_HANDLE)
-[![Website](https://img.shields.io/badge/Website-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://YOUR_SITE)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
--->
+## About
 
-</div>
+I work across custom application development, e-commerce, websites,
+digital products, and creative production workflows. I focus on building
+practical technology that helps businesses organize work, improve
+operations, and deliver better digital experiences.
 
----
+-   **Software:** Business applications, internal tools, APIs, and
+    integrations
+-   **E-commerce:** Shopify apps, plugins, and store integrations
+-   **Web:** Business websites and digital platforms
+-   **Creative technology:** Photo-retouching and image-production
+    workflows
+-   **Product development:** Turning ideas into useful digital products
 
-## 👨‍💻 About Me
+## Technology
 
-I work across custom application development, e-commerce, websites, digital products, and creative production workflows, with a focus on solving real business needs.
+::: {align="center"}
+`<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,tailwind,nodejs,express,postgres,mysql,mongodb,docker,cloudflare,vercel,git,github&perline=9" alt="Technology stack" />`{=html}
+:::
 
-- 🧩 **Custom development:** Applications, integrations, and business tools
-- 🛍️ **E-commerce:** Custom Shopify apps, plugins, and store integrations
-- 🌐 **Web development:** Websites and digital experiences for businesses
-- 🎨 **Creative services:** Photo retouching and image-production workflows
-- 🚀 **Product development:** Turning ideas into practical digital products
+## Selected Projects
 
-## 🛠️ Technologies & Tools
+### Business Software & Productivity
 
-**Languages:** JavaScript · TypeScript · SQL
+  -----------------------------------------------------------------------
+  Project                             Description
+  ----------------------------------- -----------------------------------
+  **Automated Invoice System**        Accounting and invoicing
+                                      application for business
+                                      transactions and financial
+                                      workflows
 
-**Frontend:** React · Next.js · HTML5 · CSS3 · Tailwind CSS
+  **Ekman India's Automated           Workspace automation project
+  Workspace**                         
 
-**Backend & APIs:** Node.js · REST APIs · Third-party API integrations
+  **Git Push Studio**                 Developer-focused tool and product
+                                      project
 
-**Databases:** PostgreSQL · MySQL · MongoDB
+  **Combined App Money Spend          Expense-tracking application
+  Tracker**                           concept
 
-**E-commerce:** Shopify · Custom Shopify apps and integrations
+  **TextExpander**                    Productivity tool project
+  -----------------------------------------------------------------------
 
-**Tools & Deployment:** Git · GitHub · GitHub Actions · Docker · Cloudflare · Vercel
+### Digital Products & Platforms
 
-## 🚀 Selected Projects
+  Project                Description
+  ---------------------- -----------------------------------
+  **Cedo**               Digital product project
+  **DeviceCompareHub**   Device comparison platform
+  **My Garage App**      Automotive application project
+  **Talentry App**       Application project
+  **VendoraTools**       Digital tools and product website
 
-### Software, Tools & Digital Products
+### Business, Travel & Creative
 
-| Project | What it is |
-| --- | --- |
-| **Automated Invoice System** | Invoice generation and management software |
-| **Cedo** | Digital project |
-| **Combined App Money Spend Tracker** | Expense-tracking app concept |
-| **DeviceCompareHub** | Device comparison platform |
-| **Ekman India's Automated Workspace** | Workspace automation |
-| **Git Push Studio** | Developer tool |
-| **My Garage App** | Automotive application |
-| **Talentry App** | Application project |
-| **TextExpander** | Productivity tool |
+  -----------------------------------------------------------------------
+  Project                             Description
+  ----------------------------------- -----------------------------------
+  **Popular Auto Works**              Automotive business project
 
-### Websites, Brands & Business Projects
+  **Prakash Tours & Travels**         Travel and fleet booking management
+                                      project
 
-| Project | What it is |
-| --- | --- |
-| **[gitpushstudio.in](https://gitpushstudio.in)** | Website for Git Push Studio |
-| **Popular Auto Works** | Automotive business |
-| **Prakash Tour and Travels** | Travel business |
-| **RAW Studio** | Studio / creative project |
-| **Studios Workspace** | Workspace-related project |
-| **[trendloom.in](https://trendloom.in)** | Website / brand |
-| **trendloomstudio** | Studio / brand |
+  **RAW Studio**                      Creative studio project
 
-## 💼 Services & Collaboration
+  **Studios Workspace**               Workspace-related project
+  -----------------------------------------------------------------------
 
-- Custom application development
-- Shopify apps, plugins, and e-commerce integrations
-- Websites for businesses and brands
-- Workflow automation and API integrations
-- Photo retouching and image-production services
+### Websites & Brands
 
-I'm interested in collaborating on practical software, e-commerce, productivity, and creative-workflow projects.
+  --------------------------------------------------------------------------
+  Website                                Focus
+  -------------------------------------- -----------------------------------
+  [TrendLoom Media                       Digital services and business brand
+  India](https://trendloom.in)           
 
-## 📊 GitHub Stats
+  [TrendLoom                             Creative and digital studio brand
+  Studio](https://trendloomstudio.com)   
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=trendloomstudio&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=trendloomstudio&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-</div>
+  [Git Push                              Git Push Studio website
+  Studio](https://gitpushstudio.in)      
+  --------------------------------------------------------------------------
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=trendloomstudio&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
-</div>
+## GitHub Activity
 
----
+::: {align="center"}
+`<img height="165" src="https://github-readme-stats.vercel.app/api?username=trendloomstudio&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics" />`{=html}
+`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=trendloomstudio&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />`{=html}
 
-<div align="center">
+`<img src="https://streak-stats.demolab.com?user=trendloomstudio&hide_border=true&theme=transparent" alt="GitHub contribution streak" />`{=html}
+:::
 
-*Thanks for visiting my profile. Feel free to explore my repositories and projects.*
+## What I Work On
 
-</div>
+-   Custom application and business software development
+-   Shopify apps, plugins, and e-commerce integrations
+-   Websites and digital platforms
+-   Workflow automation and API integrations
+-   Photo retouching and image-production services
+
+------------------------------------------------------------------------
+
+::: {align="center"}
+**Let's build something useful.**
+
+[LinkedIn](https://www.linkedin.com/in/ajitwaghare) ·
+[TrendLoom](https://trendloom.in) ·
+[GitHub](https://github.com/trendloomstudio)
+:::
